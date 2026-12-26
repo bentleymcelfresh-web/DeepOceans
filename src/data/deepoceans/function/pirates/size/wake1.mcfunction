@@ -1,0 +1,9 @@
+particle minecraft:splash ^0 ^0 ^6 0.6 0.2 0.4 0.2 24 force
+particle minecraft:cloud ^1.3 ^0 ^4 0.2 0.1 0.5 0.02 1 force
+particle minecraft:cloud ^-1.3 ^0 ^4 0.2 0.1 0.5 0.02 1 force
+particle minecraft:bubble_pop ^0 ^0.1 ^-7 1 0.1 1.5 0.02 16 force
+particle minecraft:fishing ^0 ^0.1 ^-8 1 0 2 0.05 8 force
+particle minecraft:poof ^0 ^0.1 ^-7.5 0.8 0.05 0.8 0.01 2 force
+particle minecraft:falling_water ^1.6 ^0.6 ^0 0.1 0.2 3 0 8 force
+particle minecraft:falling_water ^-1.6 ^0.6 ^0 0.1 0.2 3 0 8 force
+particle minecraft:campfire_cosy_smoke ^0 ^3 ^-6 0.1 0.1 0.1 0.005 1 force

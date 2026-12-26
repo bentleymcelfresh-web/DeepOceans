@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:poisonous_potato",
+  "minecraft:purple_dye"
+ ],
+ "result": {
+  "id": "minecraft:bubble_coral_fan",
+  "count": 2
+ }
+}

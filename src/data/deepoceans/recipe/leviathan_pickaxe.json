@@ -1,0 +1,54 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MMM",
+  " S ",
+  " S "
+ ],
+ "key": {
+  "M": "minecraft:globe_banner_pattern",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:netherite_pickaxe",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:leviathan_pickaxe",
+   "minecraft:item_name": "Leviathan Pickaxe",
+   "minecraft:max_stack_size": 1,
+   "minecraft:max_damage": 3500,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:attack_damage",
+     "id": "deepoceans:leviathan_pickaxe_attack_damage",
+     "amount": 8,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:attack_speed",
+     "id": "deepoceans:leviathan_pickaxe_attack_speed",
+     "amount": -2.8,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:submerged_mining_speed",
+     "id": "deepoceans:leviathan_pickaxe_submerged_mining_speed",
+     "amount": 1.0,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:mining_efficiency",
+     "id": "deepoceans:leviathan_pickaxe_mining_efficiency",
+     "amount": 14.0,
+     "operation": "add_value",
+     "slot": "mainhand"
+    }
+   ],
+   "minecraft:rarity": "epic"
+  }
+ }
+}

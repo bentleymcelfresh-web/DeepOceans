@@ -1,0 +1,130 @@
+{
+ "structures": [
+  {
+   "structure": "deepoceans:sunken_temple",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:drowned_galleon",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:merchant_wreck",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:pirate_flagship",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:atlantis_plaza",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:coral_palace",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:abyssal_vault",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:diver_outpost",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:research_dome",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:pearl_dome",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:kraken_altar",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:moon_circle",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:rune_stones",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:leviathan_graveyard",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:whale_fall",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:watch_tower",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:lighthouse_ruin",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:obsidian_spire",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:desert_pyramid",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:prism_pyramid",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:black_pyramid",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:kelp_village",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:fisher_hamlet",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:frozen_shrine",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:magma_forge",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:amethyst_grotto",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:sculk_hollow",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:coral_cavern",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:copper_works",
+   "weight": 1
+  },
+  {
+   "structure": "deepoceans:emperor_court",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 20,
+  "separation": 9,
+  "salt": 73190455
+ }
+}

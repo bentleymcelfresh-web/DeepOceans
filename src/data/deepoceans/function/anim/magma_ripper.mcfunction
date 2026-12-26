@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/magma_ripper/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/magma_ripper/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/magma_ripper/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/magma_ripper/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/magma_ripper/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/magma_ripper/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/magma_ripper/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/magma_ripper/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/magma_ripper/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/magma_ripper/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/magma_ripper/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/magma_ripper/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/magma_ripper/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/magma_ripper/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/magma_ripper/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/magma_ripper/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/magma_ripper/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/magma_ripper/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/magma_ripper/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/magma_ripper/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/magma_ripper/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/magma_ripper/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/magma_ripper/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/magma_ripper/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/magma_ripper/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/magma_ripper/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/magma_ripper/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/magma_ripper/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/magma_ripper/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/magma_ripper/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/magma_ripper/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/magma_ripper/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/magma_ripper/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/magma_ripper/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/magma_ripper/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/magma_ripper/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/magma_ripper/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/magma_ripper/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/magma_ripper/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/magma_ripper/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/magma_ripper/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/magma_ripper/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/magma_ripper/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/magma_ripper/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/magma_ripper/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/magma_ripper/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/magma_ripper/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/magma_ripper/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/magma_ripper/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/magma_ripper/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/magma_ripper/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/magma_ripper/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/magma_ripper/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/magma_ripper/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/magma_ripper/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/magma_ripper/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/magma_ripper/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/magma_ripper/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/magma_ripper/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/magma_ripper/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/magma_ripper/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/magma_ripper/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/magma_ripper/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/magma_ripper/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/magma_ripper/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/magma_ripper/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/magma_ripper/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/magma_ripper/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/magma_ripper/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/magma_ripper/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/magma_ripper/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/magma_ripper/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/magma_ripper/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/magma_ripper/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/magma_ripper/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/magma_ripper/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/magma_ripper/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/magma_ripper/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/magma_ripper/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/magma_ripper/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/magma_ripper/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/magma_ripper/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/magma_ripper/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/magma_ripper/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/magma_ripper/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/magma_ripper/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/magma_ripper/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/magma_ripper/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/magma_ripper/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/magma_ripper/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/magma_ripper/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/magma_ripper/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/magma_ripper/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/magma_ripper/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/magma_ripper/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/magma_ripper/h31

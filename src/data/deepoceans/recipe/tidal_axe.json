@@ -1,0 +1,53 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MM",
+  "MS",
+  " S"
+ ],
+ "key": {
+  "M": "minecraft:poisonous_potato",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:iron_axe",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:tidal_axe",
+   "minecraft:item_name": "Tidal Axe",
+   "minecraft:max_stack_size": 1,
+   "minecraft:max_damage": 600,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:attack_damage",
+     "id": "deepoceans:tidal_axe_attack_damage",
+     "amount": 8,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:attack_speed",
+     "id": "deepoceans:tidal_axe_attack_speed",
+     "amount": -3.0,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:submerged_mining_speed",
+     "id": "deepoceans:tidal_axe_submerged_mining_speed",
+     "amount": 0.3,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:mining_efficiency",
+     "id": "deepoceans:tidal_axe_mining_efficiency",
+     "amount": 2.4,
+     "operation": "add_value",
+     "slot": "mainhand"
+    }
+   ]
+  }
+ }
+}

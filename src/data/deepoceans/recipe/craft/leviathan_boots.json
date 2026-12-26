@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "M M"
+ ],
+ "key": {
+  "M": "minecraft:globe_banner_pattern"
+ },
+ "result": {
+  "id": "minecraft:netherite_boots",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:leviathan_boots",
+   "minecraft:item_name": "Leviathan Boots",
+   "minecraft:max_stack_size": 1,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:leviathan_boots_armor",
+     "amount": 4,
+     "operation": "add_value",
+     "slot": "feet"
+    },
+    {
+     "type": "minecraft:armor_toughness",
+     "id": "deepoceans:leviathan_boots_armor_toughness",
+     "amount": 3,
+     "operation": "add_value",
+     "slot": "feet"
+    },
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:leviathan_boots_oxygen_bonus",
+     "amount": 3,
+     "operation": "add_value",
+     "slot": "feet"
+    },
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:leviathan_boots_water_movement_efficiency",
+     "amount": 0.30000000000000004,
+     "operation": "add_value",
+     "slot": "feet"
+    }
+   ]
+  }
+ }
+}

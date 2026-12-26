@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M",
+  "S",
+  "S"
+ ],
+ "key": {
+  "M": "minecraft:globe_banner_pattern",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:netherite_shovel",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:leviathan_shovel",
+   "minecraft:item_name": "Leviathan Shovel",
+   "minecraft:max_stack_size": 1
+  }
+ }
+}

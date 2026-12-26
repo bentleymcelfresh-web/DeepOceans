@@ -1,0 +1,51 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "MMM",
+  "M M",
+  "M M"
+ ],
+ "key": {
+  "M": "minecraft:globe_banner_pattern"
+ },
+ "result": {
+  "id": "minecraft:netherite_leggings",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:leviathan_leggings",
+   "minecraft:item_name": "Leviathan Leggings",
+   "minecraft:max_stack_size": 1,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:leviathan_leggings_armor",
+     "amount": 7,
+     "operation": "add_value",
+     "slot": "legs"
+    },
+    {
+     "type": "minecraft:armor_toughness",
+     "id": "deepoceans:leviathan_leggings_armor_toughness",
+     "amount": 3,
+     "operation": "add_value",
+     "slot": "legs"
+    },
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:leviathan_leggings_oxygen_bonus",
+     "amount": 3,
+     "operation": "add_value",
+     "slot": "legs"
+    },
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:leviathan_leggings_water_movement_efficiency",
+     "amount": 0.30000000000000004,
+     "operation": "add_value",
+     "slot": "legs"
+    }
+   ]
+  }
+ }
+}

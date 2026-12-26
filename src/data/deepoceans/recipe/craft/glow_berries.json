@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:apple"
+ ],
+ "result": {
+  "id": "minecraft:glow_berries",
+  "count": 4
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "criteria": {
+  "scale": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:poisonous_potato"
+     }
+    ]
+   }
+  },
+  "fang": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:piglin_banner_pattern"
+     }
+    ]
+   }
+  },
+  "heart": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:globe_banner_pattern"
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "scale",
+   "fang",
+   "heart"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "deepoceans:craft/tidal_helmet",
+   "deepoceans:craft/tidal_chestplate",
+   "deepoceans:craft/tidal_leggings",
+   "deepoceans:craft/tidal_boots",
+   "deepoceans:craft/tidal_shovel",
+   "deepoceans:craft/tidal_hoe",
+   "deepoceans:craft/abyssal_helmet",
+   "deepoceans:craft/abyssal_chestplate",
+   "deepoceans:craft/abyssal_leggings",
+   "deepoceans:craft/abyssal_boots",
+   "deepoceans:craft/abyssal_shovel",
+   "deepoceans:craft/abyssal_hoe",
+   "deepoceans:craft/leviathan_helmet",
+   "deepoceans:craft/leviathan_chestplate",
+   "deepoceans:craft/leviathan_leggings",
+   "deepoceans:craft/leviathan_boots",
+   "deepoceans:craft/leviathan_shovel",
+   "deepoceans:craft/leviathan_hoe",
+   "deepoceans:craft/kelp_roll",
+   "deepoceans:craft/salmon_roll",
+   "deepoceans:craft/sea_stew",
+   "deepoceans:craft/deep_chowder",
+   "deepoceans:craft/glow_soup",
+   "deepoceans:craft/fang_broth",
+   "deepoceans:craft/diver_ration",
+   "deepoceans:craft/heart_feast",
+   "deepoceans:craft/prismarine",
+   "deepoceans:craft/prismarine_bricks",
+   "deepoceans:craft/dark_prismarine",
+   "deepoceans:craft/sea_lantern",
+   "deepoceans:craft/sandstone",
+   "deepoceans:craft/clay",
+   "deepoceans:craft/flint",
+   "deepoceans:craft/light_blue_stained_glass",
+   "deepoceans:craft/cyan_wool",
+   "deepoceans:craft/seagrass",
+   "deepoceans:craft/kelp",
+   "deepoceans:craft/sea_pickle",
+   "deepoceans:craft/ink_sac",
+   "deepoceans:craft/glow_ink_sac",
+   "deepoceans:craft/nautilus_shell",
+   "deepoceans:craft/water_bucket",
+   "deepoceans:craft/cobweb",
+   "deepoceans:craft/bone_meal",
+   "deepoceans:craft/prismarine_crystals",
+   "deepoceans:craft/prismarine_shard",
+   "deepoceans:craft/cyan_terracotta",
+   "deepoceans:craft/cyan_concrete_powder",
+   "deepoceans:craft/packed_ice",
+   "deepoceans:craft/blue_ice",
+   "deepoceans:craft/snow_block",
+   "deepoceans:craft/moss_block",
+   "deepoceans:craft/bricks",
+   "deepoceans:craft/terracotta",
+   "deepoceans:craft/coal",
+   "deepoceans:craft/leather",
+   "deepoceans:craft/turtle_scute",
+   "deepoceans:craft/lily_pad",
+   "deepoceans:craft/glow_lichen",
+   "deepoceans:craft/soul_torch",
+   "deepoceans:craft/soul_lantern",
+   "deepoceans:craft/experience_bottle",
+   "deepoceans:craft/glow_berries",
+   "deepoceans:craft/tube_coral",
+   "deepoceans:craft/tube_coral_fan",
+   "deepoceans:craft/tube_coral_block",
+   "deepoceans:craft/brain_coral",
+   "deepoceans:craft/brain_coral_fan",
+   "deepoceans:craft/brain_coral_block",
+   "deepoceans:craft/bubble_coral",
+   "deepoceans:craft/bubble_coral_fan",
+   "deepoceans:craft/bubble_coral_block",
+   "deepoceans:craft/fire_coral",
+   "deepoceans:craft/fire_coral_fan",
+   "deepoceans:craft/fire_coral_block",
+   "deepoceans:craft/horn_coral",
+   "deepoceans:craft/horn_coral_fan",
+   "deepoceans:craft/horn_coral_block",
+   "deepoceans:craft/blackstone",
+   "deepoceans:craft/magma_block",
+   "deepoceans:craft/soul_sand",
+   "deepoceans:craft/mycelium",
+   "deepoceans:craft/golden_apple",
+   "deepoceans:craft/chainmail_chestplate",
+   "deepoceans:craft/chainmail_helmet",
+   "deepoceans:craft/saddle",
+   "deepoceans:craft/lead",
+   "deepoceans:craft/name_tag",
+   "deepoceans:craft/wither_rose",
+   "deepoceans:craft/dragon_breath",
+   "deepoceans:craft/fire_charge",
+   "deepoceans:craft/arrow",
+   "deepoceans:craft/spectral_arrow",
+   "deepoceans:craft/crying_obsidian",
+   "deepoceans:craft/experience_bottle_94",
+   "deepoceans:craft/wet_sponge",
+   "deepoceans:craft/sponge",
+   "deepoceans:craft/ender_eye",
+   "deepoceans:craft/phantom_membrane",
+   "deepoceans:craft/ghast_tear",
+   "deepoceans:craft/nether_brick",
+   "deepoceans:craft/magma_cream",
+   "deepoceans:craft/blaze_powder",
+   "deepoceans:craft/heart_of_the_sea",
+   "deepoceans:craft/trident",
+   "deepoceans:craft/beacon",
+   "deepoceans:craft/enchanted_golden_apple",
+   "deepoceans:craft/conduit",
+   "deepoceans:craft/elytra",
+   "deepoceans:craft/totem_of_undying",
+   "deepoceans:craft/ancient_debris",
+   "deepoceans:craft/nether_star",
+   "deepoceans:craft/shulker_box",
+   "deepoceans:craft/netherite_ingot",
+   "deepoceans:craft/trench_fang",
+   "deepoceans:craft/lodestone",
+   "deepoceans:craft/respawn_anchor",
+   "deepoceans:abyssal_sword",
+   "deepoceans:tidal_sword",
+   "deepoceans:leviathan_axe",
+   "deepoceans:abyss_pearl",
+   "deepoceans:tide_charm",
+   "deepoceans:tidal_axe",
+   "deepoceans:abyssal_axe",
+   "deepoceans:leviathan_sword",
+   "deepoceans:tidal_pickaxe",
+   "deepoceans:abyssal_pickaxe",
+   "deepoceans:leviathan_pickaxe",
+   "deepoceans:oxygen_tank_1",
+   "deepoceans:dive_mask_1",
+   "deepoceans:swimsuit_1",
+   "deepoceans:flippers_1",
+   "deepoceans:propeller_1",
+   "deepoceans:sonar_1",
+   "deepoceans:upgrade_kit_2",
+   "deepoceans:upgrade_kit_3"
+  ]
+ }
+}

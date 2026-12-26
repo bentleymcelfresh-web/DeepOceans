@@ -1,0 +1,32 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "I I",
+  "CRC",
+  "III"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "C": "minecraft:copper_block",
+  "R": "minecraft:redstone_block"
+ },
+ "result": {
+  "id": "minecraft:flower_banner_pattern",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:propeller_1",
+   "minecraft:item_name": "Propeller Motor",
+   "minecraft:max_stack_size": 1,
+   "minecraft:custom_data": {
+    "do_gear": "propeller",
+    "do_tier": 1
+   },
+   "minecraft:consumable": {
+    "consume_seconds": 100000,
+    "animation": "none",
+    "has_consume_particles": false
+   }
+  }
+ }
+}

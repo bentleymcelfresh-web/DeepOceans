@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/trench_serpent/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/trench_serpent/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/trench_serpent/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/trench_serpent/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/trench_serpent/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/trench_serpent/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/trench_serpent/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/trench_serpent/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/trench_serpent/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/trench_serpent/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/trench_serpent/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/trench_serpent/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/trench_serpent/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/trench_serpent/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/trench_serpent/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/trench_serpent/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/trench_serpent/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/trench_serpent/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/trench_serpent/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/trench_serpent/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/trench_serpent/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/trench_serpent/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/trench_serpent/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/trench_serpent/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/trench_serpent/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/trench_serpent/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/trench_serpent/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/trench_serpent/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/trench_serpent/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/trench_serpent/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/trench_serpent/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/trench_serpent/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/trench_serpent/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/trench_serpent/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/trench_serpent/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/trench_serpent/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/trench_serpent/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/trench_serpent/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/trench_serpent/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/trench_serpent/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/trench_serpent/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/trench_serpent/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/trench_serpent/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/trench_serpent/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/trench_serpent/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/trench_serpent/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/trench_serpent/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/trench_serpent/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/trench_serpent/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/trench_serpent/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/trench_serpent/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/trench_serpent/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/trench_serpent/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/trench_serpent/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/trench_serpent/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/trench_serpent/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/trench_serpent/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/trench_serpent/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/trench_serpent/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/trench_serpent/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/trench_serpent/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/trench_serpent/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/trench_serpent/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/trench_serpent/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/trench_serpent/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/trench_serpent/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/trench_serpent/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/trench_serpent/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/trench_serpent/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/trench_serpent/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/trench_serpent/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/trench_serpent/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/trench_serpent/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/trench_serpent/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/trench_serpent/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/trench_serpent/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/trench_serpent/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/trench_serpent/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/trench_serpent/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/trench_serpent/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/trench_serpent/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/trench_serpent/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/trench_serpent/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/trench_serpent/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/trench_serpent/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/trench_serpent/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/trench_serpent/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/trench_serpent/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/trench_serpent/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/trench_serpent/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/trench_serpent/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/trench_serpent/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/trench_serpent/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/trench_serpent/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/trench_serpent/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/trench_serpent/h31

@@ -1,0 +1,43 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "SSS",
+  "SES",
+  "SSS"
+ ],
+ "key": {
+  "S": "minecraft:poisonous_potato",
+  "E": "minecraft:ender_pearl"
+ },
+ "result": {
+  "id": "minecraft:pumpkin_pie",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:abyss_pearl",
+   "minecraft:item_name": "Abyss Pearl",
+   "minecraft:max_stack_size": 64,
+   "minecraft:consumable": {
+    "consume_seconds": 1.0,
+    "on_consume_effects": [
+     {
+      "type": "minecraft:apply_effects",
+      "effects": [
+       {
+        "id": "minecraft:conduit_power",
+        "duration": 3600,
+        "amplifier": 0
+       },
+       {
+        "id": "minecraft:night_vision",
+        "duration": 3600,
+        "amplifier": 0
+       }
+      ]
+     }
+    ]
+   },
+   "minecraft:rarity": "rare"
+  }
+ }
+}

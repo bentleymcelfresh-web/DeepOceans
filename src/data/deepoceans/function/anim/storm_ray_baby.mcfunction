@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/storm_ray_baby/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/storm_ray_baby/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/storm_ray_baby/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/storm_ray_baby/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/storm_ray_baby/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/storm_ray_baby/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/storm_ray_baby/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/storm_ray_baby/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/storm_ray_baby/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/storm_ray_baby/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/storm_ray_baby/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/storm_ray_baby/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/storm_ray_baby/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/storm_ray_baby/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/storm_ray_baby/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/storm_ray_baby/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/storm_ray_baby/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/storm_ray_baby/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/storm_ray_baby/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/storm_ray_baby/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/storm_ray_baby/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/storm_ray_baby/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/storm_ray_baby/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/storm_ray_baby/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/storm_ray_baby/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/storm_ray_baby/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/storm_ray_baby/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/storm_ray_baby/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/storm_ray_baby/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/storm_ray_baby/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/storm_ray_baby/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/storm_ray_baby/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/storm_ray_baby/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/storm_ray_baby/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/storm_ray_baby/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/storm_ray_baby/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/storm_ray_baby/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/storm_ray_baby/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/storm_ray_baby/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/storm_ray_baby/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/storm_ray_baby/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/storm_ray_baby/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/storm_ray_baby/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/storm_ray_baby/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/storm_ray_baby/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/storm_ray_baby/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/storm_ray_baby/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/storm_ray_baby/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/storm_ray_baby/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/storm_ray_baby/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/storm_ray_baby/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/storm_ray_baby/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/storm_ray_baby/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/storm_ray_baby/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/storm_ray_baby/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/storm_ray_baby/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/storm_ray_baby/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/storm_ray_baby/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/storm_ray_baby/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/storm_ray_baby/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/storm_ray_baby/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/storm_ray_baby/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/storm_ray_baby/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/storm_ray_baby/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/storm_ray_baby/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/storm_ray_baby/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/storm_ray_baby/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/storm_ray_baby/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/storm_ray_baby/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/storm_ray_baby/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/storm_ray_baby/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/storm_ray_baby/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/storm_ray_baby/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/storm_ray_baby/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/storm_ray_baby/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/storm_ray_baby/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/storm_ray_baby/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/storm_ray_baby/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/storm_ray_baby/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/storm_ray_baby/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/storm_ray_baby/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/storm_ray_baby/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/storm_ray_baby/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/storm_ray_baby/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/storm_ray_baby/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/storm_ray_baby/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/storm_ray_baby/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/storm_ray_baby/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/storm_ray_baby/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/storm_ray_baby/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/storm_ray_baby/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/storm_ray_baby/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/storm_ray_baby/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/storm_ray_baby/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/storm_ray_baby/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/storm_ray_baby/h31

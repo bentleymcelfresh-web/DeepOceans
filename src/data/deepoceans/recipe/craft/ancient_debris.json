@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:globe_banner_pattern",
+  "minecraft:obsidian"
+ ],
+ "result": {
+  "id": "minecraft:ancient_debris",
+  "count": 2
+ }
+}

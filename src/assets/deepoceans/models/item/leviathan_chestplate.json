@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "deepoceans:item/leviathan_chestplate"
+ }
+}

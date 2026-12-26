@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:vine"
+ ],
+ "result": {
+  "id": "minecraft:glow_lichen",
+  "count": 3
+ }
+}

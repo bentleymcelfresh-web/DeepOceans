@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/reef_colossus/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/reef_colossus/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/reef_colossus/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/reef_colossus/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/reef_colossus/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/reef_colossus/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/reef_colossus/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/reef_colossus/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/reef_colossus/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/reef_colossus/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/reef_colossus/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/reef_colossus/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/reef_colossus/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/reef_colossus/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/reef_colossus/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/reef_colossus/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/reef_colossus/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/reef_colossus/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/reef_colossus/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/reef_colossus/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/reef_colossus/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/reef_colossus/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/reef_colossus/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/reef_colossus/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/reef_colossus/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/reef_colossus/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/reef_colossus/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/reef_colossus/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/reef_colossus/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/reef_colossus/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/reef_colossus/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/reef_colossus/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/reef_colossus/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/reef_colossus/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/reef_colossus/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/reef_colossus/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/reef_colossus/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/reef_colossus/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/reef_colossus/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/reef_colossus/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/reef_colossus/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/reef_colossus/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/reef_colossus/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/reef_colossus/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/reef_colossus/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/reef_colossus/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/reef_colossus/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/reef_colossus/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/reef_colossus/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/reef_colossus/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/reef_colossus/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/reef_colossus/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/reef_colossus/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/reef_colossus/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/reef_colossus/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/reef_colossus/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/reef_colossus/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/reef_colossus/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/reef_colossus/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/reef_colossus/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/reef_colossus/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/reef_colossus/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/reef_colossus/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/reef_colossus/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/reef_colossus/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/reef_colossus/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/reef_colossus/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/reef_colossus/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/reef_colossus/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/reef_colossus/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/reef_colossus/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/reef_colossus/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/reef_colossus/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/reef_colossus/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/reef_colossus/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/reef_colossus/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/reef_colossus/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/reef_colossus/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/reef_colossus/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/reef_colossus/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/reef_colossus/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/reef_colossus/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/reef_colossus/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/reef_colossus/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/reef_colossus/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/reef_colossus/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/reef_colossus/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/reef_colossus/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/reef_colossus/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/reef_colossus/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/reef_colossus/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/reef_colossus/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/reef_colossus/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/reef_colossus/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/reef_colossus/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/reef_colossus/h31

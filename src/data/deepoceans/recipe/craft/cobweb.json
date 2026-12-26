@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:string"
+ ],
+ "result": {
+  "id": "minecraft:cobweb",
+  "count": 1
+ }
+}

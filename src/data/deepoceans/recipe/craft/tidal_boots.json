@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "M M"
+ ],
+ "key": {
+  "M": "minecraft:poisonous_potato"
+ },
+ "result": {
+  "id": "minecraft:iron_boots",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:tidal_boots",
+   "minecraft:item_name": "Tidal Boots",
+   "minecraft:max_stack_size": 1,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:tidal_boots_armor",
+     "amount": 2,
+     "operation": "add_value",
+     "slot": "feet"
+    },
+    {
+     "type": "minecraft:armor_toughness",
+     "id": "deepoceans:tidal_boots_armor_toughness",
+     "amount": 0,
+     "operation": "add_value",
+     "slot": "feet"
+    },
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:tidal_boots_oxygen_bonus",
+     "amount": 1,
+     "operation": "add_value",
+     "slot": "feet"
+    },
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:tidal_boots_water_movement_efficiency",
+     "amount": 0.1,
+     "operation": "add_value",
+     "slot": "feet"
+    }
+   ]
+  }
+ }
+}

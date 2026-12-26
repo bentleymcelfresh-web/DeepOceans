@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:glass"
+ ],
+ "result": {
+  "id": "minecraft:light_blue_stained_glass",
+  "count": 2
+ }
+}

@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/tide_tyrant/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/tide_tyrant/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/tide_tyrant/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/tide_tyrant/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/tide_tyrant/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/tide_tyrant/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/tide_tyrant/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/tide_tyrant/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/tide_tyrant/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/tide_tyrant/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/tide_tyrant/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/tide_tyrant/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/tide_tyrant/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/tide_tyrant/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/tide_tyrant/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/tide_tyrant/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/tide_tyrant/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/tide_tyrant/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/tide_tyrant/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/tide_tyrant/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/tide_tyrant/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/tide_tyrant/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/tide_tyrant/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/tide_tyrant/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/tide_tyrant/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/tide_tyrant/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/tide_tyrant/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/tide_tyrant/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/tide_tyrant/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/tide_tyrant/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/tide_tyrant/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/tide_tyrant/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/tide_tyrant/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/tide_tyrant/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/tide_tyrant/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/tide_tyrant/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/tide_tyrant/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/tide_tyrant/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/tide_tyrant/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/tide_tyrant/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/tide_tyrant/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/tide_tyrant/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/tide_tyrant/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/tide_tyrant/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/tide_tyrant/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/tide_tyrant/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/tide_tyrant/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/tide_tyrant/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/tide_tyrant/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/tide_tyrant/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/tide_tyrant/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/tide_tyrant/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/tide_tyrant/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/tide_tyrant/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/tide_tyrant/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/tide_tyrant/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/tide_tyrant/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/tide_tyrant/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/tide_tyrant/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/tide_tyrant/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/tide_tyrant/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/tide_tyrant/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/tide_tyrant/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/tide_tyrant/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/tide_tyrant/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/tide_tyrant/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/tide_tyrant/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/tide_tyrant/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/tide_tyrant/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/tide_tyrant/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/tide_tyrant/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/tide_tyrant/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/tide_tyrant/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/tide_tyrant/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/tide_tyrant/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/tide_tyrant/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/tide_tyrant/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/tide_tyrant/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/tide_tyrant/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/tide_tyrant/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/tide_tyrant/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/tide_tyrant/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/tide_tyrant/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/tide_tyrant/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/tide_tyrant/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/tide_tyrant/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/tide_tyrant/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/tide_tyrant/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/tide_tyrant/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/tide_tyrant/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/tide_tyrant/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/tide_tyrant/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/tide_tyrant/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/tide_tyrant/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/tide_tyrant/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/tide_tyrant/h31

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:piglin_banner_pattern",
+  "minecraft:gold_ingot"
+ ],
+ "result": {
+  "id": "minecraft:golden_apple",
+  "count": 1
+ }
+}

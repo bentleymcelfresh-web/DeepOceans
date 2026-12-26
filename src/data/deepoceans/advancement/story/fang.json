@@ -1,0 +1,29 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:piglin_banner_pattern",
+   "components": {
+    "minecraft:item_model": "deepoceans:trench_fang"
+   }
+  },
+  "title": "Bite Back",
+  "description": "Collect a Trench Fang",
+  "frame": "task"
+ },
+ "criteria": {
+  "trench_fang": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:piglin_banner_pattern",
+      "components": {
+       "minecraft:item_model": "deepoceans:trench_fang"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "deepoceans:story/tidal"
+}

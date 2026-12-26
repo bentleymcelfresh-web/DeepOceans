@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:piglin_banner_pattern",
+  "minecraft:sugar"
+ ],
+ "result": {
+  "id": "minecraft:ghast_tear",
+  "count": 1
+ }
+}

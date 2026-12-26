@@ -1,0 +1,20 @@
+{
+ "criteria": {
+  "use": {
+   "trigger": "minecraft:using_item",
+   "conditions": {
+    "item": {
+     "predicates": {
+      "minecraft:custom_data": {
+       "do_gear": "propeller",
+       "do_tier": 1
+      }
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "deepoceans:gear/propeller_1"
+ }
+}

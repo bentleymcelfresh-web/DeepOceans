@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:poisonous_potato",
+  "minecraft:pink_dye"
+ ],
+ "result": {
+  "id": "minecraft:brain_coral_fan",
+  "count": 2
+ }
+}

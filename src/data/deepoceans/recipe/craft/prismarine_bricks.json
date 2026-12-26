@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:stone_bricks"
+ ],
+ "result": {
+  "id": "minecraft:prismarine_bricks",
+  "count": 2
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "MMM",
+  "M M"
+ ],
+ "key": {
+  "M": "minecraft:globe_banner_pattern"
+ },
+ "result": {
+  "id": "minecraft:netherite_helmet",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:leviathan_helmet",
+   "minecraft:item_name": "Leviathan Helmet",
+   "minecraft:max_stack_size": 1,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:leviathan_helmet_armor",
+     "amount": 4,
+     "operation": "add_value",
+     "slot": "head"
+    },
+    {
+     "type": "minecraft:armor_toughness",
+     "id": "deepoceans:leviathan_helmet_armor_toughness",
+     "amount": 3,
+     "operation": "add_value",
+     "slot": "head"
+    },
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:leviathan_helmet_oxygen_bonus",
+     "amount": 3,
+     "operation": "add_value",
+     "slot": "head"
+    },
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:leviathan_helmet_water_movement_efficiency",
+     "amount": 0.30000000000000004,
+     "operation": "add_value",
+     "slot": "head"
+    }
+   ]
+  }
+ }
+}

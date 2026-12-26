@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:paper"
+ ],
+ "result": {
+  "id": "minecraft:nautilus_shell",
+  "count": 1
+ }
+}

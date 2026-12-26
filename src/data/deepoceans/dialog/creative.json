@@ -1,0 +1,114 @@
+{
+ "type": "minecraft:multi_action",
+ "title": "Deep Oceans Creative",
+ "columns": 2,
+ "actions": [
+  {
+   "label": "Tools and weapons",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 1"
+   }
+  },
+  {
+   "label": "Armor",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 2"
+   }
+  },
+  {
+   "label": "Diving gear",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 3"
+   }
+  },
+  {
+   "label": "Food",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 4"
+   }
+  },
+  {
+   "label": "Materials",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 5"
+   }
+  },
+  {
+   "label": "Power items",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 6"
+   }
+  },
+  {
+   "label": "Creature eggs",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 7"
+   }
+  },
+  {
+   "label": "Giant eggs",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 8"
+   }
+  },
+  {
+   "label": "Summon gold pirate ship",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 9"
+   }
+  },
+  {
+   "label": "Summon blackbeard pirate ship",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 10"
+   }
+  },
+  {
+   "label": "Summon scarlet pirate ship",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 11"
+   }
+  },
+  {
+   "label": "Summon ghost pirate ship",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 12"
+   }
+  },
+  {
+   "label": "Summon rover pirate ship",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "/trigger do_menu set 13"
+   }
+  }
+ ],
+ "exit_action": {
+  "label": "Close"
+ }
+}

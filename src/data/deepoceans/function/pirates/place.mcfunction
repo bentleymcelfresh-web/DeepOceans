@@ -1,0 +1,2 @@
+execute if block ~0 ~-1 ~0 minecraft:water if block ~0 ~-1 ~8 minecraft:water if block ~0 ~-1 ~-8 minecraft:water if block ~ ~-1 ~8 minecraft:water if block ~ ~-1 ~-8 minecraft:water if block ~2 ~-1 ~ minecraft:water if block ~-2 ~-1 ~ minecraft:water rotated 0 0 run return run function deepoceans:pirates/pick
+execute if block ~ ~-1 ~ minecraft:water if block ~8 ~-1 ~ minecraft:water if block ~-8 ~-1 ~ minecraft:water if block ~ ~-1 ~2 minecraft:water if block ~ ~-1 ~-2 minecraft:water rotated 90 0 run function deepoceans:pirates/pick

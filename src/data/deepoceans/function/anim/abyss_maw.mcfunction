@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/abyss_maw/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/abyss_maw/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/abyss_maw/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/abyss_maw/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/abyss_maw/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/abyss_maw/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/abyss_maw/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/abyss_maw/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/abyss_maw/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/abyss_maw/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/abyss_maw/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/abyss_maw/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/abyss_maw/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/abyss_maw/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/abyss_maw/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/abyss_maw/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/abyss_maw/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/abyss_maw/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/abyss_maw/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/abyss_maw/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/abyss_maw/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/abyss_maw/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/abyss_maw/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/abyss_maw/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/abyss_maw/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/abyss_maw/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/abyss_maw/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/abyss_maw/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/abyss_maw/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/abyss_maw/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/abyss_maw/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/abyss_maw/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/abyss_maw/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/abyss_maw/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/abyss_maw/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/abyss_maw/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/abyss_maw/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/abyss_maw/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/abyss_maw/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/abyss_maw/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/abyss_maw/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/abyss_maw/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/abyss_maw/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/abyss_maw/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/abyss_maw/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/abyss_maw/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/abyss_maw/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/abyss_maw/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/abyss_maw/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/abyss_maw/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/abyss_maw/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/abyss_maw/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/abyss_maw/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/abyss_maw/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/abyss_maw/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/abyss_maw/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/abyss_maw/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/abyss_maw/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/abyss_maw/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/abyss_maw/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/abyss_maw/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/abyss_maw/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/abyss_maw/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/abyss_maw/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/abyss_maw/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/abyss_maw/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/abyss_maw/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/abyss_maw/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/abyss_maw/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/abyss_maw/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/abyss_maw/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/abyss_maw/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/abyss_maw/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/abyss_maw/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/abyss_maw/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/abyss_maw/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/abyss_maw/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/abyss_maw/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/abyss_maw/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/abyss_maw/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/abyss_maw/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/abyss_maw/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/abyss_maw/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/abyss_maw/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/abyss_maw/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/abyss_maw/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/abyss_maw/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/abyss_maw/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/abyss_maw/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/abyss_maw/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/abyss_maw/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/abyss_maw/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/abyss_maw/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/abyss_maw/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/abyss_maw/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/abyss_maw/h31

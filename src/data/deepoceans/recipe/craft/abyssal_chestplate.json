@@ -1,0 +1,51 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MMM",
+  "MMM"
+ ],
+ "key": {
+  "M": "minecraft:piglin_banner_pattern"
+ },
+ "result": {
+  "id": "minecraft:diamond_chestplate",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:abyssal_chestplate",
+   "minecraft:item_name": "Abyssal Chestplate",
+   "minecraft:max_stack_size": 1,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:abyssal_chestplate_armor",
+     "amount": 8,
+     "operation": "add_value",
+     "slot": "chest"
+    },
+    {
+     "type": "minecraft:armor_toughness",
+     "id": "deepoceans:abyssal_chestplate_armor_toughness",
+     "amount": 2,
+     "operation": "add_value",
+     "slot": "chest"
+    },
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:abyssal_chestplate_oxygen_bonus",
+     "amount": 2,
+     "operation": "add_value",
+     "slot": "chest"
+    },
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:abyssal_chestplate_water_movement_efficiency",
+     "amount": 0.2,
+     "operation": "add_value",
+     "slot": "chest"
+    }
+   ]
+  }
+ }
+}

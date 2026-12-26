@@ -1,0 +1,54 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MM",
+  "MS",
+  " S"
+ ],
+ "key": {
+  "M": "minecraft:globe_banner_pattern",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:netherite_axe",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:leviathan_axe",
+   "minecraft:item_name": "Leviathan Axe",
+   "minecraft:max_stack_size": 1,
+   "minecraft:max_damage": 3500,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:attack_damage",
+     "id": "deepoceans:leviathan_axe_attack_damage",
+     "amount": 13,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:attack_speed",
+     "id": "deepoceans:leviathan_axe_attack_speed",
+     "amount": -3.0,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:submerged_mining_speed",
+     "id": "deepoceans:leviathan_axe_submerged_mining_speed",
+     "amount": 1.0,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:mining_efficiency",
+     "id": "deepoceans:leviathan_axe_mining_efficiency",
+     "amount": 14.0,
+     "operation": "add_value",
+     "slot": "mainhand"
+    }
+   ],
+   "minecraft:rarity": "epic"
+  }
+ }
+}

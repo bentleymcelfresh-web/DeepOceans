@@ -1,0 +1,9 @@
+particle minecraft:splash ^0 ^0 ^16.5 1.65 0.2 0.4 0.2 66 force
+particle minecraft:cloud ^3.58 ^0 ^11 0.2 0.1 0.5 0.02 4 force
+particle minecraft:cloud ^-3.58 ^0 ^11 0.2 0.1 0.5 0.02 4 force
+particle minecraft:bubble_pop ^0 ^0.28 ^-19.25 2.75 0.1 4.12 0.02 44 force
+particle minecraft:fishing ^0 ^0.28 ^-22 2.75 0 5.5 0.05 22 force
+particle minecraft:poof ^0 ^0.28 ^-20.62 2.2 0.05 0.8 0.01 8 force
+particle minecraft:falling_water ^4.4 ^1.65 ^0 0.1 0.2 8.25 0 22 force
+particle minecraft:falling_water ^-4.4 ^1.65 ^0 0.1 0.2 8.25 0 22 force
+particle minecraft:campfire_cosy_smoke ^0 ^8.25 ^-16.5 0.1 0.1 0.1 0.005 1 force

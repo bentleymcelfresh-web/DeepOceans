@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:iron_nugget"
+ ],
+ "result": {
+  "id": "minecraft:experience_bottle",
+  "count": 1
+ }
+}

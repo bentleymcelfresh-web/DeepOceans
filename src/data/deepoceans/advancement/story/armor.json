@@ -1,0 +1,68 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_chestplate",
+   "components": {
+    "minecraft:item_model": "deepoceans:leviathan_chestplate"
+   }
+  },
+  "title": "Lord of the Deep",
+  "description": "Own a full set of Leviathan armour",
+  "frame": "challenge"
+ },
+ "criteria": {
+  "leviathan_helmet": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:netherite_helmet",
+      "components": {
+       "minecraft:item_model": "deepoceans:leviathan_helmet"
+      }
+     }
+    ]
+   }
+  },
+  "leviathan_chestplate": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:netherite_chestplate",
+      "components": {
+       "minecraft:item_model": "deepoceans:leviathan_chestplate"
+      }
+     }
+    ]
+   }
+  },
+  "leviathan_leggings": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:netherite_leggings",
+      "components": {
+       "minecraft:item_model": "deepoceans:leviathan_leggings"
+      }
+     }
+    ]
+   }
+  },
+  "leviathan_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:netherite_boots",
+      "components": {
+       "minecraft:item_model": "deepoceans:leviathan_boots"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "deepoceans:story/heart"
+}

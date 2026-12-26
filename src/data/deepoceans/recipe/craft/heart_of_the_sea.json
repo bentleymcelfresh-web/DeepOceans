@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:globe_banner_pattern",
+  "minecraft:iron_ingot"
+ ],
+ "result": {
+  "id": "minecraft:heart_of_the_sea",
+  "count": 1
+ }
+}

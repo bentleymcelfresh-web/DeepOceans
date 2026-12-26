@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:black_dye"
+ ],
+ "result": {
+  "id": "minecraft:ink_sac",
+  "count": 3
+ }
+}

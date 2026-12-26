@@ -1,0 +1,51 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "MMM",
+  "M M",
+  "M M"
+ ],
+ "key": {
+  "M": "minecraft:piglin_banner_pattern"
+ },
+ "result": {
+  "id": "minecraft:diamond_leggings",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:abyssal_leggings",
+   "minecraft:item_name": "Abyssal Leggings",
+   "minecraft:max_stack_size": 1,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:abyssal_leggings_armor",
+     "amount": 6,
+     "operation": "add_value",
+     "slot": "legs"
+    },
+    {
+     "type": "minecraft:armor_toughness",
+     "id": "deepoceans:abyssal_leggings_armor_toughness",
+     "amount": 2,
+     "operation": "add_value",
+     "slot": "legs"
+    },
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:abyssal_leggings_oxygen_bonus",
+     "amount": 2,
+     "operation": "add_value",
+     "slot": "legs"
+    },
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:abyssal_leggings_water_movement_efficiency",
+     "amount": 0.2,
+     "operation": "add_value",
+     "slot": "legs"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:deepslate"
+ ],
+ "result": {
+  "id": "minecraft:dark_prismarine",
+  "count": 2
+ }
+}

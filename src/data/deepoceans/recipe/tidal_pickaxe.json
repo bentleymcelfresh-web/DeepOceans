@@ -1,0 +1,53 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MMM",
+  " S ",
+  " S "
+ ],
+ "key": {
+  "M": "minecraft:poisonous_potato",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:iron_pickaxe",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:tidal_pickaxe",
+   "minecraft:item_name": "Tidal Pickaxe",
+   "minecraft:max_stack_size": 1,
+   "minecraft:max_damage": 600,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:attack_damage",
+     "id": "deepoceans:tidal_pickaxe_attack_damage",
+     "amount": 4,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:attack_speed",
+     "id": "deepoceans:tidal_pickaxe_attack_speed",
+     "amount": -2.8,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:submerged_mining_speed",
+     "id": "deepoceans:tidal_pickaxe_submerged_mining_speed",
+     "amount": 0.3,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:mining_efficiency",
+     "id": "deepoceans:tidal_pickaxe_mining_efficiency",
+     "amount": 2.4,
+     "operation": "add_value",
+     "slot": "mainhand"
+    }
+   ]
+  }
+ }
+}

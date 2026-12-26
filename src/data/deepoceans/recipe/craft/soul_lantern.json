@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:lantern"
+ ],
+ "result": {
+  "id": "minecraft:soul_lantern",
+  "count": 1
+ }
+}

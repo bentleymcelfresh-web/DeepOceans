@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:dirt"
+ ],
+ "result": {
+  "id": "minecraft:clay",
+  "count": 2
+ }
+}

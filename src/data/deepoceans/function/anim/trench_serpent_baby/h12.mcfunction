@@ -1,0 +1,2 @@
+execute as @s[tag=do_s0] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.0000f,-0.8000f,0.0000f],left_rotation:[0.0000f,-0.0545f,0.0000f,0.9985f],scale:[3.0000f,3.0000f,3.0000f],right_rotation:[0f,0f,0f,1f]}}
+execute as @s[tag=do_jaw] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.0116f,0.0034f,0.1056f],left_rotation:[0.2383f,-0.0529f,0.0130f,0.9697f],scale:[3.0000f,3.0000f,3.0000f],right_rotation:[0f,0f,0f,1f]}}

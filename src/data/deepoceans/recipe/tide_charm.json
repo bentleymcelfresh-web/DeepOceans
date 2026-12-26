@@ -1,0 +1,47 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " T ",
+  "SNS",
+  " S "
+ ],
+ "key": {
+  "T": "minecraft:string",
+  "S": "minecraft:poisonous_potato",
+  "N": "minecraft:nautilus_shell"
+ },
+ "result": {
+  "id": "minecraft:mojang_banner_pattern",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:tide_charm",
+   "minecraft:item_name": "Tide Charm (hold in off hand)",
+   "minecraft:max_stack_size": 1,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:charm_oxygen_bonus",
+     "amount": 4,
+     "operation": "add_value",
+     "slot": "offhand"
+    },
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:charm_water_movement_efficiency",
+     "amount": 0.6,
+     "operation": "add_value",
+     "slot": "offhand"
+    },
+    {
+     "type": "minecraft:submerged_mining_speed",
+     "id": "deepoceans:charm_submerged_mining_speed",
+     "amount": 0.8,
+     "operation": "add_value",
+     "slot": "offhand"
+    }
+   ],
+   "minecraft:rarity": "rare"
+  }
+ }
+}

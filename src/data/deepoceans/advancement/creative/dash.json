@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "use": {
+   "trigger": "minecraft:using_item",
+   "conditions": {
+    "item": {
+     "predicates": {
+      "minecraft:custom_data": {
+       "do_power": "dash"
+      }
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "deepoceans:creative/power/dash"
+ }
+}

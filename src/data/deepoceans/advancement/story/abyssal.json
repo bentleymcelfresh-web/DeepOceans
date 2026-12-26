@@ -1,0 +1,29 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:diamond_sword",
+   "components": {
+    "minecraft:item_model": "deepoceans:abyssal_sword"
+   }
+  },
+  "title": "Into the Abyss",
+  "description": "Make an Abyssal Sword",
+  "frame": "task"
+ },
+ "criteria": {
+  "abyssal_sword": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:diamond_sword",
+      "components": {
+       "minecraft:item_model": "deepoceans:abyssal_sword"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "deepoceans:story/fang"
+}

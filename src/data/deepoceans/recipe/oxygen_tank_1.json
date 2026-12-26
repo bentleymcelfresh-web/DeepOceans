@@ -1,0 +1,47 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "ICI",
+  "IGI",
+  "III"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "C": "minecraft:copper_ingot",
+  "G": "minecraft:glass"
+ },
+ "result": {
+  "id": "minecraft:flower_banner_pattern",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:oxygen_tank_1",
+   "minecraft:item_name": "Oxygen Tank",
+   "minecraft:max_stack_size": 1,
+   "minecraft:custom_data": {
+    "do_gear": "oxygen_tank",
+    "do_tier": 1
+   },
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:oxygen_tank_1_oxygen_bonus",
+     "amount": 3,
+     "operation": "add_value",
+     "slot": "chest"
+    },
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:oxygen_tank_1_armor",
+     "amount": 2,
+     "operation": "add_value",
+     "slot": "chest"
+    }
+   ],
+   "minecraft:equippable": {
+    "slot": "chest",
+    "asset_id": "deepoceans:oxygen_tank_1"
+   }
+  }
+ }
+}

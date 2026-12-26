@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:bucket"
+ ],
+ "result": {
+  "id": "minecraft:water_bucket",
+  "count": 1
+ }
+}

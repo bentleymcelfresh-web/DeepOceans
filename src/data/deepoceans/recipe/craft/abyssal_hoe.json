@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "MM",
+  " S",
+  " S"
+ ],
+ "key": {
+  "M": "minecraft:piglin_banner_pattern",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:diamond_hoe",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:abyssal_hoe",
+   "minecraft:item_name": "Abyssal Hoe",
+   "minecraft:max_stack_size": 1
+  }
+ }
+}

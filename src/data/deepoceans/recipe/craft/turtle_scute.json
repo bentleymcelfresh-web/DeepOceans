@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:leather"
+ ],
+ "result": {
+  "id": "minecraft:turtle_scute",
+  "count": 1
+ }
+}

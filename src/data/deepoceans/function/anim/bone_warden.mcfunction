@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/bone_warden/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/bone_warden/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/bone_warden/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/bone_warden/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/bone_warden/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/bone_warden/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/bone_warden/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/bone_warden/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/bone_warden/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/bone_warden/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/bone_warden/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/bone_warden/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/bone_warden/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/bone_warden/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/bone_warden/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/bone_warden/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/bone_warden/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/bone_warden/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/bone_warden/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/bone_warden/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/bone_warden/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/bone_warden/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/bone_warden/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/bone_warden/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/bone_warden/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/bone_warden/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/bone_warden/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/bone_warden/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/bone_warden/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/bone_warden/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/bone_warden/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/bone_warden/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/bone_warden/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/bone_warden/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/bone_warden/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/bone_warden/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/bone_warden/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/bone_warden/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/bone_warden/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/bone_warden/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/bone_warden/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/bone_warden/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/bone_warden/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/bone_warden/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/bone_warden/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/bone_warden/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/bone_warden/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/bone_warden/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/bone_warden/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/bone_warden/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/bone_warden/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/bone_warden/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/bone_warden/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/bone_warden/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/bone_warden/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/bone_warden/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/bone_warden/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/bone_warden/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/bone_warden/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/bone_warden/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/bone_warden/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/bone_warden/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/bone_warden/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/bone_warden/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/bone_warden/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/bone_warden/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/bone_warden/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/bone_warden/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/bone_warden/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/bone_warden/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/bone_warden/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/bone_warden/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/bone_warden/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/bone_warden/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/bone_warden/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/bone_warden/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/bone_warden/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/bone_warden/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/bone_warden/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/bone_warden/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/bone_warden/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/bone_warden/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/bone_warden/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/bone_warden/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/bone_warden/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/bone_warden/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/bone_warden/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/bone_warden/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/bone_warden/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/bone_warden/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/bone_warden/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/bone_warden/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/bone_warden/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/bone_warden/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/bone_warden/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/bone_warden/h31

@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/kelp_wyrm/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/kelp_wyrm/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/kelp_wyrm/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/kelp_wyrm/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/kelp_wyrm/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/kelp_wyrm/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/kelp_wyrm/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/kelp_wyrm/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/kelp_wyrm/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/kelp_wyrm/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/kelp_wyrm/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/kelp_wyrm/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/kelp_wyrm/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/kelp_wyrm/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/kelp_wyrm/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/kelp_wyrm/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/kelp_wyrm/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/kelp_wyrm/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/kelp_wyrm/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/kelp_wyrm/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/kelp_wyrm/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/kelp_wyrm/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/kelp_wyrm/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/kelp_wyrm/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/kelp_wyrm/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/kelp_wyrm/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/kelp_wyrm/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/kelp_wyrm/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/kelp_wyrm/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/kelp_wyrm/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/kelp_wyrm/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/kelp_wyrm/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/kelp_wyrm/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/kelp_wyrm/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/kelp_wyrm/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/kelp_wyrm/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/kelp_wyrm/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/kelp_wyrm/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/kelp_wyrm/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/kelp_wyrm/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/kelp_wyrm/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/kelp_wyrm/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/kelp_wyrm/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/kelp_wyrm/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/kelp_wyrm/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/kelp_wyrm/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/kelp_wyrm/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/kelp_wyrm/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/kelp_wyrm/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/kelp_wyrm/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/kelp_wyrm/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/kelp_wyrm/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/kelp_wyrm/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/kelp_wyrm/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/kelp_wyrm/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/kelp_wyrm/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/kelp_wyrm/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/kelp_wyrm/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/kelp_wyrm/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/kelp_wyrm/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/kelp_wyrm/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/kelp_wyrm/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/kelp_wyrm/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/kelp_wyrm/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/kelp_wyrm/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/kelp_wyrm/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/kelp_wyrm/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/kelp_wyrm/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/kelp_wyrm/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/kelp_wyrm/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/kelp_wyrm/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/kelp_wyrm/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/kelp_wyrm/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/kelp_wyrm/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/kelp_wyrm/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/kelp_wyrm/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/kelp_wyrm/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/kelp_wyrm/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/kelp_wyrm/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/kelp_wyrm/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/kelp_wyrm/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/kelp_wyrm/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/kelp_wyrm/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/kelp_wyrm/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/kelp_wyrm/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/kelp_wyrm/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/kelp_wyrm/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/kelp_wyrm/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/kelp_wyrm/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/kelp_wyrm/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/kelp_wyrm/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/kelp_wyrm/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/kelp_wyrm/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/kelp_wyrm/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/kelp_wyrm/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/kelp_wyrm/h31

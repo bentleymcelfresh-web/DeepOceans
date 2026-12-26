@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:globe_banner_pattern",
+  "minecraft:diamond"
+ ],
+ "result": {
+  "id": "minecraft:nether_star",
+  "count": 1
+ }
+}

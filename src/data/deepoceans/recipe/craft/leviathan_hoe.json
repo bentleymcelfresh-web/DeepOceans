@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "MM",
+  " S",
+  " S"
+ ],
+ "key": {
+  "M": "minecraft:globe_banner_pattern",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:netherite_hoe",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:leviathan_hoe",
+   "minecraft:item_name": "Leviathan Hoe",
+   "minecraft:max_stack_size": 1
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:flint"
+ ],
+ "result": {
+  "id": "minecraft:prismarine_shard",
+  "count": 3
+ }
+}

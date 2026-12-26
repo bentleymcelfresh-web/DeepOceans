@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:bamboo"
+ ],
+ "result": {
+  "id": "minecraft:kelp",
+  "count": 6
+ }
+}

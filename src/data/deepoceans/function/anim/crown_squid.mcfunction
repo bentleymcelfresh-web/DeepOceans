@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/crown_squid/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/crown_squid/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/crown_squid/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/crown_squid/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/crown_squid/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/crown_squid/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/crown_squid/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/crown_squid/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/crown_squid/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/crown_squid/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/crown_squid/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/crown_squid/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/crown_squid/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/crown_squid/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/crown_squid/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/crown_squid/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/crown_squid/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/crown_squid/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/crown_squid/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/crown_squid/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/crown_squid/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/crown_squid/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/crown_squid/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/crown_squid/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/crown_squid/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/crown_squid/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/crown_squid/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/crown_squid/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/crown_squid/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/crown_squid/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/crown_squid/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/crown_squid/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/crown_squid/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/crown_squid/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/crown_squid/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/crown_squid/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/crown_squid/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/crown_squid/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/crown_squid/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/crown_squid/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/crown_squid/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/crown_squid/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/crown_squid/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/crown_squid/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/crown_squid/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/crown_squid/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/crown_squid/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/crown_squid/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/crown_squid/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/crown_squid/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/crown_squid/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/crown_squid/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/crown_squid/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/crown_squid/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/crown_squid/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/crown_squid/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/crown_squid/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/crown_squid/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/crown_squid/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/crown_squid/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/crown_squid/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/crown_squid/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/crown_squid/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/crown_squid/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/crown_squid/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/crown_squid/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/crown_squid/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/crown_squid/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/crown_squid/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/crown_squid/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/crown_squid/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/crown_squid/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/crown_squid/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/crown_squid/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/crown_squid/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/crown_squid/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/crown_squid/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/crown_squid/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/crown_squid/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/crown_squid/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/crown_squid/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/crown_squid/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/crown_squid/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/crown_squid/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/crown_squid/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/crown_squid/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/crown_squid/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/crown_squid/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/crown_squid/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/crown_squid/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/crown_squid/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/crown_squid/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/crown_squid/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/crown_squid/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/crown_squid/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/crown_squid/h31

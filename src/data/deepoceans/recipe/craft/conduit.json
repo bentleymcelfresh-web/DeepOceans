@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:globe_banner_pattern",
+  "minecraft:nautilus_shell"
+ ],
+ "result": {
+  "id": "minecraft:conduit",
+  "count": 1
+ }
+}

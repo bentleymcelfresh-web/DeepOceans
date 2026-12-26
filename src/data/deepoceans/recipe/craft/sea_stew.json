@@ -1,0 +1,42 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:bowl",
+  "minecraft:cod",
+  "minecraft:salmon"
+ ],
+ "result": {
+  "id": "minecraft:pumpkin_pie",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:sea_stew",
+   "minecraft:item_name": "Sea Stew",
+   "minecraft:max_stack_size": 64,
+   "minecraft:food": {
+    "nutrition": 10,
+    "saturation": 12,
+    "can_always_eat": true
+   },
+   "minecraft:consumable": {
+    "consume_seconds": 1.6,
+    "animation": "eat",
+    "sound": "minecraft:entity.generic.eat",
+    "has_consume_particles": true,
+    "on_consume_effects": [
+     {
+      "type": "minecraft:apply_effects",
+      "effects": [
+       {
+        "id": "minecraft:regeneration",
+        "duration": 160,
+        "amplifier": 0
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

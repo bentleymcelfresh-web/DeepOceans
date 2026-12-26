@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:globe_banner_pattern",
+  "minecraft:emerald"
+ ],
+ "result": {
+  "id": "minecraft:totem_of_undying",
+  "count": 1
+ }
+}

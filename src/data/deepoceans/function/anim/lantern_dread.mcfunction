@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/lantern_dread/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/lantern_dread/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/lantern_dread/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/lantern_dread/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/lantern_dread/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/lantern_dread/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/lantern_dread/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/lantern_dread/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/lantern_dread/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/lantern_dread/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/lantern_dread/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/lantern_dread/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/lantern_dread/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/lantern_dread/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/lantern_dread/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/lantern_dread/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/lantern_dread/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/lantern_dread/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/lantern_dread/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/lantern_dread/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/lantern_dread/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/lantern_dread/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/lantern_dread/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/lantern_dread/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/lantern_dread/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/lantern_dread/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/lantern_dread/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/lantern_dread/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/lantern_dread/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/lantern_dread/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/lantern_dread/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/lantern_dread/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/lantern_dread/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/lantern_dread/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/lantern_dread/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/lantern_dread/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/lantern_dread/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/lantern_dread/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/lantern_dread/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/lantern_dread/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/lantern_dread/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/lantern_dread/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/lantern_dread/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/lantern_dread/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/lantern_dread/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/lantern_dread/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/lantern_dread/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/lantern_dread/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/lantern_dread/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/lantern_dread/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/lantern_dread/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/lantern_dread/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/lantern_dread/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/lantern_dread/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/lantern_dread/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/lantern_dread/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/lantern_dread/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/lantern_dread/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/lantern_dread/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/lantern_dread/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/lantern_dread/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/lantern_dread/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/lantern_dread/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/lantern_dread/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/lantern_dread/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/lantern_dread/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/lantern_dread/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/lantern_dread/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/lantern_dread/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/lantern_dread/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/lantern_dread/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/lantern_dread/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/lantern_dread/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/lantern_dread/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/lantern_dread/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/lantern_dread/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/lantern_dread/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/lantern_dread/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/lantern_dread/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/lantern_dread/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/lantern_dread/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/lantern_dread/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/lantern_dread/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/lantern_dread/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/lantern_dread/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/lantern_dread/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/lantern_dread/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/lantern_dread/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/lantern_dread/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/lantern_dread/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/lantern_dread/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/lantern_dread/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/lantern_dread/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/lantern_dread/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/lantern_dread/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/lantern_dread/h31

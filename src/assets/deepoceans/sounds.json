@@ -1,1 +1,360 @@
-{"roar_close": {"sounds": [{"name": "deepoceans:close1", "attenuation_distance": 32}, {"name": "deepoceans:close2", "attenuation_distance": 32}]}, "roar_far": {"sounds": [{"name": "deepoceans:far1", "attenuation_distance": 48}, {"name": "deepoceans:far2", "attenuation_distance": 48}, {"name": "deepoceans:far3", "attenuation_distance": 48}]}, "swim": {"sounds": [{"name": "deepoceans:swim", "attenuation_distance": 24}]}}
+{
+ "roar_close": {
+  "sounds": [
+   {
+    "name": "deepoceans:close1",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "deepoceans:close2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "roar_far": {
+  "sounds": [
+   {
+    "name": "deepoceans:far1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "deepoceans:far2",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "deepoceans:far3",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "swim": {
+  "sounds": [
+   {
+    "name": "deepoceans:swim",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "hurt_abyss_jelly": {
+  "sounds": [
+   "deepoceans:hurt/abyss_jelly"
+  ]
+ },
+ "hurt_abyss_maw": {
+  "sounds": [
+   "deepoceans:hurt/abyss_maw"
+  ]
+ },
+ "hurt_anglerfish": {
+  "sounds": [
+   "deepoceans:hurt/anglerfish"
+  ]
+ },
+ "hurt_bone_warden": {
+  "sounds": [
+   "deepoceans:hurt/bone_warden"
+  ]
+ },
+ "hurt_charybdis": {
+  "sounds": [
+   "deepoceans:hurt/charybdis"
+  ]
+ },
+ "hurt_coral_crab": {
+  "sounds": [
+   "deepoceans:hurt/coral_crab"
+  ]
+ },
+ "hurt_crown_squid": {
+  "sounds": [
+   "deepoceans:hurt/crown_squid"
+  ]
+ },
+ "hurt_crystal_turtle": {
+  "sounds": [
+   "deepoceans:hurt/crystal_turtle"
+  ]
+ },
+ "hurt_frill_shark": {
+  "sounds": [
+   "deepoceans:hurt/frill_shark"
+  ]
+ },
+ "hurt_frost_fang": {
+  "sounds": [
+   "deepoceans:hurt/frost_fang"
+  ]
+ },
+ "hurt_ghost_whale": {
+  "sounds": [
+   "deepoceans:hurt/ghost_whale"
+  ]
+ },
+ "hurt_ghostfish": {
+  "sounds": [
+   "deepoceans:hurt/ghostfish"
+  ]
+ },
+ "hurt_gulper_eel": {
+  "sounds": [
+   "deepoceans:hurt/gulper_eel"
+  ]
+ },
+ "hurt_hammerhead": {
+  "sounds": [
+   "deepoceans:hurt/hammerhead"
+  ]
+ },
+ "hurt_hippocampus": {
+  "sounds": [
+   "deepoceans:hurt/hippocampus"
+  ]
+ },
+ "hurt_hydra": {
+  "sounds": [
+   "deepoceans:hurt/hydra"
+  ]
+ },
+ "hurt_isopod": {
+  "sounds": [
+   "deepoceans:hurt/isopod"
+  ]
+ },
+ "hurt_kelp_wyrm": {
+  "sounds": [
+   "deepoceans:hurt/kelp_wyrm"
+  ]
+ },
+ "hurt_kraken": {
+  "sounds": [
+   "deepoceans:hurt/kraken"
+  ]
+ },
+ "hurt_lantern_dread": {
+  "sounds": [
+   "deepoceans:hurt/lantern_dread"
+  ]
+ },
+ "hurt_lantern_jelly": {
+  "sounds": [
+   "deepoceans:hurt/lantern_jelly"
+  ]
+ },
+ "hurt_leviathan": {
+  "sounds": [
+   "deepoceans:hurt/leviathan"
+  ]
+ },
+ "hurt_lionfish": {
+  "sounds": [
+   "deepoceans:hurt/lionfish"
+  ]
+ },
+ "hurt_lure_squid": {
+  "sounds": [
+   "deepoceans:hurt/lure_squid"
+  ]
+ },
+ "hurt_magma_ripper": {
+  "sounds": [
+   "deepoceans:hurt/magma_ripper"
+  ]
+ },
+ "hurt_manta": {
+  "sounds": [
+   "deepoceans:hurt/manta"
+  ]
+ },
+ "hurt_megalodon": {
+  "sounds": [
+   "deepoceans:hurt/megalodon"
+  ]
+ },
+ "hurt_moon_jelly": {
+  "sounds": [
+   "deepoceans:hurt/moon_jelly"
+  ]
+ },
+ "hurt_moon_turtle": {
+  "sounds": [
+   "deepoceans:hurt/moon_turtle"
+  ]
+ },
+ "hurt_narwhal": {
+  "sounds": [
+   "deepoceans:hurt/narwhal"
+  ]
+ },
+ "hurt_oarfish": {
+  "sounds": [
+   "deepoceans:hurt/oarfish"
+  ]
+ },
+ "hurt_parrot_darter": {
+  "sounds": [
+   "deepoceans:hurt/parrot_darter"
+  ]
+ },
+ "hurt_reef_colossus": {
+  "sounds": [
+   "deepoceans:hurt/reef_colossus"
+  ]
+ },
+ "hurt_reef_ray": {
+  "sounds": [
+   "deepoceans:hurt/reef_ray"
+  ]
+ },
+ "hurt_reef_shark": {
+  "sounds": [
+   "deepoceans:hurt/reef_shark"
+  ]
+ },
+ "hurt_sea_bunny": {
+  "sounds": [
+   "deepoceans:hurt/sea_bunny"
+  ]
+ },
+ "hurt_sea_serpent": {
+  "sounds": [
+   "deepoceans:hurt/sea_serpent"
+  ]
+ },
+ "hurt_selkie_seal": {
+  "sounds": [
+   "deepoceans:hurt/selkie_seal"
+  ]
+ },
+ "hurt_siren_fish": {
+  "sounds": [
+   "deepoceans:hurt/siren_fish"
+  ]
+ },
+ "hurt_storm_ray": {
+  "sounds": [
+   "deepoceans:hurt/storm_ray"
+  ]
+ },
+ "hurt_sunfin": {
+  "sounds": [
+   "deepoceans:hurt/sunfin"
+  ]
+ },
+ "hurt_swordjaw": {
+  "sounds": [
+   "deepoceans:hurt/swordjaw"
+  ]
+ },
+ "hurt_tide_tyrant": {
+  "sounds": [
+   "deepoceans:hurt/tide_tyrant"
+  ]
+ },
+ "hurt_trench_crab": {
+  "sounds": [
+   "deepoceans:hurt/trench_crab"
+  ]
+ },
+ "hurt_trench_serpent": {
+  "sounds": [
+   "deepoceans:hurt/trench_serpent"
+  ]
+ },
+ "hurt_viperfish": {
+  "sounds": [
+   "deepoceans:hurt/viperfish"
+  ]
+ },
+ "hurt_void_coil": {
+  "sounds": [
+   "deepoceans:hurt/void_coil"
+  ]
+ },
+ "hurt_void_ray": {
+  "sounds": [
+   "deepoceans:hurt/void_ray"
+  ]
+ },
+ "lev_call": {
+  "sounds": [
+   {
+    "name": "deepoceans:voice/call0",
+    "attenuation_distance": 96
+   },
+   {
+    "name": "deepoceans:voice/call1",
+    "attenuation_distance": 96
+   },
+   {
+    "name": "deepoceans:voice/call2",
+    "attenuation_distance": 96
+   },
+   {
+    "name": "deepoceans:voice/call3",
+    "attenuation_distance": 96
+   },
+   {
+    "name": "deepoceans:voice/call4",
+    "attenuation_distance": 96
+   },
+   {
+    "name": "deepoceans:voice/call5",
+    "attenuation_distance": 96
+   },
+   {
+    "name": "deepoceans:voice/call6",
+    "attenuation_distance": 96
+   },
+   {
+    "name": "deepoceans:voice/call7",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "lev_growl": {
+  "sounds": [
+   {
+    "name": "deepoceans:voice/growl0",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "deepoceans:voice/growl1",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "deepoceans:voice/growl2",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "deepoceans:voice/growl3",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "deepoceans:voice/growl4",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "lev_bite": {
+  "sounds": [
+   {
+    "name": "deepoceans:voice/bite0",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "deepoceans:voice/bite1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "deepoceans:voice/bite2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "motor": {
+  "sounds": [
+   "deepoceans:motor"
+  ],
+  "subtitle": "Propeller whirs"
+ }
+}

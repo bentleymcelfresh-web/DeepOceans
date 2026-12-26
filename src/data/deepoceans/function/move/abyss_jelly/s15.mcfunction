@@ -1,0 +1,1 @@
+execute if entity @s[tag=do_p_body] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.0000f,-0.9343f,0.0000f],left_rotation:[0.0000f,0.0000f,0.0000f,1.0000f],scale:[1.8893f,1.6908f,1.8893f],right_rotation:[0f,0f,0f,1f]}}

@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/frost_fang/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/frost_fang/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/frost_fang/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/frost_fang/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/frost_fang/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/frost_fang/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/frost_fang/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/frost_fang/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/frost_fang/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/frost_fang/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/frost_fang/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/frost_fang/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/frost_fang/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/frost_fang/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/frost_fang/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/frost_fang/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/frost_fang/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/frost_fang/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/frost_fang/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/frost_fang/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/frost_fang/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/frost_fang/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/frost_fang/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/frost_fang/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/frost_fang/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/frost_fang/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/frost_fang/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/frost_fang/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/frost_fang/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/frost_fang/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/frost_fang/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/frost_fang/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/frost_fang/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/frost_fang/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/frost_fang/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/frost_fang/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/frost_fang/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/frost_fang/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/frost_fang/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/frost_fang/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/frost_fang/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/frost_fang/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/frost_fang/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/frost_fang/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/frost_fang/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/frost_fang/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/frost_fang/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/frost_fang/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/frost_fang/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/frost_fang/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/frost_fang/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/frost_fang/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/frost_fang/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/frost_fang/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/frost_fang/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/frost_fang/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/frost_fang/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/frost_fang/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/frost_fang/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/frost_fang/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/frost_fang/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/frost_fang/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/frost_fang/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/frost_fang/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/frost_fang/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/frost_fang/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/frost_fang/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/frost_fang/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/frost_fang/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/frost_fang/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/frost_fang/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/frost_fang/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/frost_fang/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/frost_fang/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/frost_fang/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/frost_fang/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/frost_fang/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/frost_fang/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/frost_fang/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/frost_fang/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/frost_fang/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/frost_fang/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/frost_fang/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/frost_fang/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/frost_fang/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/frost_fang/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/frost_fang/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/frost_fang/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/frost_fang/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/frost_fang/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/frost_fang/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/frost_fang/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/frost_fang/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/frost_fang/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/frost_fang/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/frost_fang/h31

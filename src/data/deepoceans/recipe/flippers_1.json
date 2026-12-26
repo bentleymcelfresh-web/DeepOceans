@@ -1,0 +1,45 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "S S",
+  "K K"
+ ],
+ "key": {
+  "S": "minecraft:slime_ball",
+  "K": "minecraft:dried_kelp_block"
+ },
+ "result": {
+  "id": "minecraft:flower_banner_pattern",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:flippers_1",
+   "minecraft:item_name": "Flippers",
+   "minecraft:max_stack_size": 1,
+   "minecraft:custom_data": {
+    "do_gear": "flippers",
+    "do_tier": 1
+   },
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:flippers_1_water_movement_efficiency",
+     "amount": 0.2,
+     "operation": "add_value",
+     "slot": "feet"
+    },
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:flippers_1_armor",
+     "amount": 1,
+     "operation": "add_value",
+     "slot": "feet"
+    }
+   ],
+   "minecraft:equippable": {
+    "slot": "feet",
+    "asset_id": "deepoceans:flippers_1"
+   }
+  }
+ }
+}

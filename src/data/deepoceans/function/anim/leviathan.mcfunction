@@ -1,32 +1,64 @@
-execute if score #f do matches 0 on passengers run function deepoceans:anim/leviathan/0
-execute if score #f do matches 1 on passengers run function deepoceans:anim/leviathan/1
-execute if score #f do matches 2 on passengers run function deepoceans:anim/leviathan/2
-execute if score #f do matches 3 on passengers run function deepoceans:anim/leviathan/3
-execute if score #f do matches 4 on passengers run function deepoceans:anim/leviathan/4
-execute if score #f do matches 5 on passengers run function deepoceans:anim/leviathan/5
-execute if score #f do matches 6 on passengers run function deepoceans:anim/leviathan/6
-execute if score #f do matches 7 on passengers run function deepoceans:anim/leviathan/7
-execute if score #f do matches 8 on passengers run function deepoceans:anim/leviathan/8
-execute if score #f do matches 9 on passengers run function deepoceans:anim/leviathan/9
-execute if score #f do matches 10 on passengers run function deepoceans:anim/leviathan/10
-execute if score #f do matches 11 on passengers run function deepoceans:anim/leviathan/11
-execute if score #f do matches 12 on passengers run function deepoceans:anim/leviathan/12
-execute if score #f do matches 13 on passengers run function deepoceans:anim/leviathan/13
-execute if score #f do matches 14 on passengers run function deepoceans:anim/leviathan/14
-execute if score #f do matches 15 on passengers run function deepoceans:anim/leviathan/15
-execute if score #f do matches 16 on passengers run function deepoceans:anim/leviathan/16
-execute if score #f do matches 17 on passengers run function deepoceans:anim/leviathan/17
-execute if score #f do matches 18 on passengers run function deepoceans:anim/leviathan/18
-execute if score #f do matches 19 on passengers run function deepoceans:anim/leviathan/19
-execute if score #f do matches 20 on passengers run function deepoceans:anim/leviathan/20
-execute if score #f do matches 21 on passengers run function deepoceans:anim/leviathan/21
-execute if score #f do matches 22 on passengers run function deepoceans:anim/leviathan/22
-execute if score #f do matches 23 on passengers run function deepoceans:anim/leviathan/23
-execute if score #f do matches 24 on passengers run function deepoceans:anim/leviathan/24
-execute if score #f do matches 25 on passengers run function deepoceans:anim/leviathan/25
-execute if score #f do matches 26 on passengers run function deepoceans:anim/leviathan/26
-execute if score #f do matches 27 on passengers run function deepoceans:anim/leviathan/27
-execute if score #f do matches 28 on passengers run function deepoceans:anim/leviathan/28
-execute if score #f do matches 29 on passengers run function deepoceans:anim/leviathan/29
-execute if score #f do matches 30 on passengers run function deepoceans:anim/leviathan/30
-execute if score #f do matches 31 on passengers run function deepoceans:anim/leviathan/31
+execute unless score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/leviathan/s0
+execute unless score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/leviathan/s1
+execute unless score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/leviathan/s2
+execute unless score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/leviathan/s3
+execute unless score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/leviathan/s4
+execute unless score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/leviathan/s5
+execute unless score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/leviathan/s6
+execute unless score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/leviathan/s7
+execute unless score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/leviathan/s8
+execute unless score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/leviathan/s9
+execute unless score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/leviathan/s10
+execute unless score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/leviathan/s11
+execute unless score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/leviathan/s12
+execute unless score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/leviathan/s13
+execute unless score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/leviathan/s14
+execute unless score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/leviathan/s15
+execute unless score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/leviathan/s16
+execute unless score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/leviathan/s17
+execute unless score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/leviathan/s18
+execute unless score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/leviathan/s19
+execute unless score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/leviathan/s20
+execute unless score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/leviathan/s21
+execute unless score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/leviathan/s22
+execute unless score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/leviathan/s23
+execute unless score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/leviathan/s24
+execute unless score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/leviathan/s25
+execute unless score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/leviathan/s26
+execute unless score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/leviathan/s27
+execute unless score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/leviathan/s28
+execute unless score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/leviathan/s29
+execute unless score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/leviathan/s30
+execute unless score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/leviathan/s31
+execute if score @s do_t matches 201.. if score #f do matches 0 on passengers run function deepoceans:anim/leviathan/h0
+execute if score @s do_t matches 201.. if score #f do matches 1 on passengers run function deepoceans:anim/leviathan/h1
+execute if score @s do_t matches 201.. if score #f do matches 2 on passengers run function deepoceans:anim/leviathan/h2
+execute if score @s do_t matches 201.. if score #f do matches 3 on passengers run function deepoceans:anim/leviathan/h3
+execute if score @s do_t matches 201.. if score #f do matches 4 on passengers run function deepoceans:anim/leviathan/h4
+execute if score @s do_t matches 201.. if score #f do matches 5 on passengers run function deepoceans:anim/leviathan/h5
+execute if score @s do_t matches 201.. if score #f do matches 6 on passengers run function deepoceans:anim/leviathan/h6
+execute if score @s do_t matches 201.. if score #f do matches 7 on passengers run function deepoceans:anim/leviathan/h7
+execute if score @s do_t matches 201.. if score #f do matches 8 on passengers run function deepoceans:anim/leviathan/h8
+execute if score @s do_t matches 201.. if score #f do matches 9 on passengers run function deepoceans:anim/leviathan/h9
+execute if score @s do_t matches 201.. if score #f do matches 10 on passengers run function deepoceans:anim/leviathan/h10
+execute if score @s do_t matches 201.. if score #f do matches 11 on passengers run function deepoceans:anim/leviathan/h11
+execute if score @s do_t matches 201.. if score #f do matches 12 on passengers run function deepoceans:anim/leviathan/h12
+execute if score @s do_t matches 201.. if score #f do matches 13 on passengers run function deepoceans:anim/leviathan/h13
+execute if score @s do_t matches 201.. if score #f do matches 14 on passengers run function deepoceans:anim/leviathan/h14
+execute if score @s do_t matches 201.. if score #f do matches 15 on passengers run function deepoceans:anim/leviathan/h15
+execute if score @s do_t matches 201.. if score #f do matches 16 on passengers run function deepoceans:anim/leviathan/h16
+execute if score @s do_t matches 201.. if score #f do matches 17 on passengers run function deepoceans:anim/leviathan/h17
+execute if score @s do_t matches 201.. if score #f do matches 18 on passengers run function deepoceans:anim/leviathan/h18
+execute if score @s do_t matches 201.. if score #f do matches 19 on passengers run function deepoceans:anim/leviathan/h19
+execute if score @s do_t matches 201.. if score #f do matches 20 on passengers run function deepoceans:anim/leviathan/h20
+execute if score @s do_t matches 201.. if score #f do matches 21 on passengers run function deepoceans:anim/leviathan/h21
+execute if score @s do_t matches 201.. if score #f do matches 22 on passengers run function deepoceans:anim/leviathan/h22
+execute if score @s do_t matches 201.. if score #f do matches 23 on passengers run function deepoceans:anim/leviathan/h23
+execute if score @s do_t matches 201.. if score #f do matches 24 on passengers run function deepoceans:anim/leviathan/h24
+execute if score @s do_t matches 201.. if score #f do matches 25 on passengers run function deepoceans:anim/leviathan/h25
+execute if score @s do_t matches 201.. if score #f do matches 26 on passengers run function deepoceans:anim/leviathan/h26
+execute if score @s do_t matches 201.. if score #f do matches 27 on passengers run function deepoceans:anim/leviathan/h27
+execute if score @s do_t matches 201.. if score #f do matches 28 on passengers run function deepoceans:anim/leviathan/h28
+execute if score @s do_t matches 201.. if score #f do matches 29 on passengers run function deepoceans:anim/leviathan/h29
+execute if score @s do_t matches 201.. if score #f do matches 30 on passengers run function deepoceans:anim/leviathan/h30
+execute if score @s do_t matches 201.. if score #f do matches 31 on passengers run function deepoceans:anim/leviathan/h31

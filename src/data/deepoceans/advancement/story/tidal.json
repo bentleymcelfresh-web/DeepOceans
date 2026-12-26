@@ -1,0 +1,29 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_sword",
+   "components": {
+    "minecraft:item_model": "deepoceans:tidal_sword"
+   }
+  },
+  "title": "Turning the Tide",
+  "description": "Make a Tidal Sword",
+  "frame": "task"
+ },
+ "criteria": {
+  "tidal_sword": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:iron_sword",
+      "components": {
+       "minecraft:item_model": "deepoceans:tidal_sword"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "deepoceans:story/root"
+}

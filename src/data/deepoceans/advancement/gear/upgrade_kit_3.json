@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "eat": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "predicates": {
+      "minecraft:custom_data": {
+       "do_kit": 3
+      }
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "deepoceans:gear/upgrade_kit_3"
+ }
+}

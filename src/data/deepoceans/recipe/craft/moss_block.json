@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:mossy_cobblestone"
+ ],
+ "result": {
+  "id": "minecraft:moss_block",
+  "count": 2
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:piglin_banner_pattern",
+  "minecraft:gunpowder"
+ ],
+ "result": {
+  "id": "minecraft:fire_charge",
+  "count": 6
+ }
+}

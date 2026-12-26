@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:poisonous_potato",
+  "minecraft:lime_dye"
+ ],
+ "result": {
+  "id": "minecraft:sea_pickle",
+  "count": 2
+ }
+}

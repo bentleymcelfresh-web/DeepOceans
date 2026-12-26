@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "MMM",
+  "M M"
+ ],
+ "key": {
+  "M": "minecraft:piglin_banner_pattern"
+ },
+ "result": {
+  "id": "minecraft:diamond_helmet",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:abyssal_helmet",
+   "minecraft:item_name": "Abyssal Helmet",
+   "minecraft:max_stack_size": 1,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:armor",
+     "id": "deepoceans:abyssal_helmet_armor",
+     "amount": 3,
+     "operation": "add_value",
+     "slot": "head"
+    },
+    {
+     "type": "minecraft:armor_toughness",
+     "id": "deepoceans:abyssal_helmet_armor_toughness",
+     "amount": 2,
+     "operation": "add_value",
+     "slot": "head"
+    },
+    {
+     "type": "minecraft:oxygen_bonus",
+     "id": "deepoceans:abyssal_helmet_oxygen_bonus",
+     "amount": 2,
+     "operation": "add_value",
+     "slot": "head"
+    },
+    {
+     "type": "minecraft:water_movement_efficiency",
+     "id": "deepoceans:abyssal_helmet_water_movement_efficiency",
+     "amount": 0.2,
+     "operation": "add_value",
+     "slot": "head"
+    }
+   ]
+  }
+ }
+}

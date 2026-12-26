@@ -1,0 +1,54 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "M",
+  "M",
+  "S"
+ ],
+ "key": {
+  "M": "minecraft:piglin_banner_pattern",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "minecraft:diamond_sword",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "deepoceans:abyssal_sword",
+   "minecraft:item_name": "Abyssal Sword",
+   "minecraft:max_stack_size": 1,
+   "minecraft:max_damage": 2000,
+   "minecraft:attribute_modifiers": [
+    {
+     "type": "minecraft:attack_damage",
+     "id": "deepoceans:abyssal_sword_attack_damage",
+     "amount": 8,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:attack_speed",
+     "id": "deepoceans:abyssal_sword_attack_speed",
+     "amount": -2.4,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:submerged_mining_speed",
+     "id": "deepoceans:abyssal_sword_submerged_mining_speed",
+     "amount": 0.6,
+     "operation": "add_value",
+     "slot": "mainhand"
+    },
+    {
+     "type": "minecraft:mining_efficiency",
+     "id": "deepoceans:abyssal_sword_mining_efficiency",
+     "amount": 0,
+     "operation": "add_value",
+     "slot": "mainhand"
+    }
+   ],
+   "minecraft:rarity": "uncommon"
+  }
+ }
+}

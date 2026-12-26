@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:piglin_banner_pattern",
+  "minecraft:book"
+ ],
+ "result": {
+  "id": "minecraft:experience_bottle",
+  "count": 4
+ }
+}

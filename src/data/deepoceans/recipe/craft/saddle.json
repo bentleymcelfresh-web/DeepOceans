@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:piglin_banner_pattern",
+  "minecraft:leather"
+ ],
+ "result": {
+  "id": "minecraft:saddle",
+  "count": 1
+ }
+}
