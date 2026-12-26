@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "id": "deepoceans", "version": "7.0.0", "name": "Deep Oceans", "description": "Deep oceans with new and mythical sea life.", "environment": "*", "depends": {"minecraft": "26.4.x", "fabric-api": "*"}}

@@ -1,0 +1,13 @@
+execute positioned ~-60 ~ ~30 run function deepoceans:spawn/kelp_wyrm
+execute positioned ~-30 ~ ~30 run function deepoceans:spawn/abyss_maw
+execute positioned ~0 ~ ~30 run function deepoceans:spawn/tide_tyrant
+execute positioned ~30 ~ ~30 run function deepoceans:spawn/void_coil
+execute positioned ~60 ~ ~30 run function deepoceans:spawn/reef_colossus
+execute positioned ~-60 ~ ~60 run function deepoceans:spawn/lantern_dread
+execute positioned ~-30 ~ ~60 run function deepoceans:spawn/trench_serpent
+execute positioned ~0 ~ ~60 run function deepoceans:spawn/storm_ray
+execute positioned ~30 ~ ~60 run function deepoceans:spawn/bone_warden
+execute positioned ~60 ~ ~60 run function deepoceans:spawn/magma_ripper
+execute positioned ~-60 ~ ~90 run function deepoceans:spawn/frost_fang
+execute positioned ~-30 ~ ~90 run function deepoceans:spawn/crown_squid
+execute positioned ~0 ~ ~90 run function deepoceans:spawn/leviathan

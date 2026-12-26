@@ -1,0 +1,1 @@
+execute as @a[gamemode=!spectator] at @s if entity @e[tag=do_giant,distance=29..96] if predicate {condition:"minecraft:random_chance",chance:0.3} at @e[tag=do_giant,sort=nearest,limit=1] run playsound deepoceans:roar_far hostile @s ~ ~ ~ 6 1

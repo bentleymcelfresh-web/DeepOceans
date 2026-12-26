@@ -1,0 +1,23 @@
+{
+  "feature": "deepoceans:abyss_water",
+  "placement": [
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": -59
+      }
+    },
+    {
+      "type": "minecraft:cuboid",
+      "xz_size": 16,
+      "y_size": 5
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:lava"
+      }
+    }
+  ]
+}

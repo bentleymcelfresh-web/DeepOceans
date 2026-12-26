@@ -1,0 +1,9 @@
+execute if biome ~ ~ ~ minecraft:frozen_ocean run function deepoceans:habitat/frozen
+execute if biome ~ ~ ~ minecraft:deep_frozen_ocean run function deepoceans:habitat/frozen
+execute if biome ~ ~ ~ minecraft:cold_ocean run function deepoceans:habitat/frozen
+execute if biome ~ ~ ~ minecraft:deep_cold_ocean run function deepoceans:habitat/frozen
+execute if biome ~ ~ ~ minecraft:warm_ocean run function deepoceans:habitat/warm
+execute if biome ~ ~ ~ minecraft:lukewarm_ocean run function deepoceans:habitat/warm
+execute if biome ~ ~ ~ minecraft:deep_lukewarm_ocean run function deepoceans:habitat/warm
+execute if biome ~ ~ ~ minecraft:ocean run function deepoceans:habitat/open
+execute if biome ~ ~ ~ minecraft:deep_ocean run function deepoceans:habitat/open
